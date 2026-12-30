@@ -1,0 +1,9 @@
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.pzw binary
+*.pbix binary
+*.pka binary
+*.pptx binary
+*.docx binary
+*.pdf binary
