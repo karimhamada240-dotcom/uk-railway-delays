@@ -41,7 +41,6 @@ df["Purchase_Month"] = df["Date of Purchase"].dt.month
 df["Journey_Day"] = df["Date of Journey"].dt.day
 df["Journey_Month"] = df["Date of Journey"].dt.month
 
-# Handle missing actual arrival times by assuming on-time arrival
 # Unknown or cancelled arrivals have no observed delay.
 df = df.loc[df["Journey Status"].ne("Cancelled")].copy()
 def minutes(series):
